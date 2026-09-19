@@ -36,7 +36,7 @@ Connect Server: 44405
 Một số bộ client có thể được cấu hình dùng cổng `44406`. Nếu client được phát kèm file cấu hình thì nên giữ nguyên cổng ghi trong file đó.
 
 ## 2. Link Download
-https://www.mediafire.com/file/5gjtjfwb71oc6d1/MuMainLauncher.zip/file
+https://www.mediafire.com/file/f2avzlhv70ie8rc/MuMainLauncher.zip/file
 
 ## 3. Nên bắt đầu như thế nào?
 
