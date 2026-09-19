@@ -33,11 +33,10 @@ Connect Server: 44405
 Địa chỉ: 100.108.169.118
 Connect Server: 44405
 ```
+Một số bộ client có thể được cấu hình dùng cổng `44406`. Nếu client được phát kèm file cấu hình thì nên giữ nguyên cổng ghi trong file đó.
 
 ## 2. Link Download
 https://www.mediafire.com/file/5gjtjfwb71oc6d1/MuMainLauncher.zip/file
-
-Một số bộ client có thể được cấu hình dùng cổng `44406`. Nếu client được phát kèm file cấu hình thì nên giữ nguyên cổng ghi trong file đó.
 
 ## 3. Nên bắt đầu như thế nào?
 
