@@ -1,7 +1,5 @@
 Welcome to the MuMain wiki!
-# Fenrir - công thức mix và nguyên liệu (OpenMU Season 6 / instant x9999)
 
-Ghi chú nội bộ, không commit vào git. Cập nhật: 2026-09-19.
 
 ## Chuỗi mix (Chaos Goblin)
 
